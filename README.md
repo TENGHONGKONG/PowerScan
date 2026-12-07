@@ -40,10 +40,6 @@ The research report and supplementary material provide the mathematical framewor
 
 The repository contains R scripts covering the experimental investigations, including preliminary and superseded configurations. Package requirements and experimental settings are specified within individual scripts where applicable.
 
-## AI Assistance
-
-Generative AI was used extensively to assist with experimental design, code implementation, mathematical analysis and manuscript preparation.
-
 ## Project Status
 
 Completed exploratory investigation. PowerScan is a research prototype, not a validated production-ready statistical tool.
